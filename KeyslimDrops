@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeySlim Drops | Official Product Information</title>
+
+    <!-- Google Ads Quality Signals -->
+    <meta name="description" content="Learn what KeySlim Drops is, how it works, ingredients, and important consumer information. Official product overview.">
+    <meta name="robots" content="index, follow">
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #ffffff;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            color: #1f6f78;
+            text-align: center;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .product-image {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        .product-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        .info-box {
+            background-color: #f0f8fa;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 25px 0;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .feature {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 15px;
+            text-align: center;
+            background-color: #ffffff;
+        }
+
+        .cta {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .cta a {
+            background-color: #28a745;
+            color: #ffffff;
+            padding: 16px 34px;
+            font-size: 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        .cta a:hover {
+            background-color: #218838;
+        }
+
+        .security {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .security img {
+            max-width: 90px;
+            margin: 10px;
+        }
+
+        .disclaimer {
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>KeySlim Drops</h1>
+    <p style="text-align:center;">
+        Official consumer information about the KeySlim Drops dietary supplement
+    </p>
+
+    <!-- Product Images -->
+    <div class="product-image">
+        <img src="keyslim-1.jpeg" alt="KeySlim Drops bottle">
+    </div>
+
+    <div class="product-image">
+        <img src="keyslim-2.jpeg" alt="KeySlim Drops packaging">
+    </div>
+
+    <div class="product-image">
+        <img src="keyslim-3.jpeg" alt="KeySlim Drops supplement">
+    </div>
+
+    <div class="info-box">
+        <h2>What Is KeySlim Drops?</h2>
+        <p>
+            KeySlim Drops is a liquid dietary supplement formulated with carefully selected ingredients.
+            It was developed to support individuals who want to maintain a balanced lifestyle alongside
+            healthy nutrition and regular daily habits.
+        </p>
+        <p>
+            The liquid format offers convenience and ease of use, making it simple to incorporate into
+            a daily routine.
+        </p>
+    </div>
+
+    <h2>Key Product Highlights</h2>
+
+    <div class="features">
+        <div class="feature">
+            <strong>✔ Natural Ingredient Profile</strong>
+            <p>Formulated with ingredients selected for quality and consistency.</p>
+        </div>
+
+        <div class="feature">
+            <strong>✔ Simple Daily Use</strong>
+            <p>Liquid drops designed for convenient daily consumption.</p>
+        </div>
+
+        <div class="feature">
+            <strong>✔ Lifestyle-Oriented Supplement</strong>
+            <p>Created to complement balanced nutrition and active routines.</p>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h2>Important Consumer Information</h2>
+        <p>
+            KeySlim Drops is manufactured following quality standards and is intended for adults
+            seeking a dietary supplement to support general wellness habits.
+        </p>
+        <p>
+            Always read the product label carefully and follow the usage instructions provided by the manufacturer.
+        </p>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+        <a href="https://getkeyslimdrops.cc/vsl1/#aff=oghenrique" target="_blank" rel="noopener">
+            Visit the Official Product Website
+        </a>
+    </div>
+
+    <!-- Trust Signals -->
+    <div class="security">
+        <h2>Safe & Secure Checkout</h2>
+        <img src="https://via.placeholder.com/80x80?text=SSL+Secure" alt="SSL Secure">
+        <img src="https://via.placeholder.com/80x80?text=Protected+Checkout" alt="Protected Checkout">
+        <img src="https://via.placeholder.com/80x80?text=Secure+Website" alt="Secure Website">
+    </div>
+
+    <!-- Disclaimer -->
+    <div class="disclaimer">
+        <p>
+            This product is not intended to diagnose, treat, cure, or prevent any disease.
+            Individual results may vary.
+        </p>
+    </div>
+
+    <footer>
+        © 2026 – Informational Website About KeySlim Drops
+    </footer>
+
+</div>
+
+</body>
+</html>
